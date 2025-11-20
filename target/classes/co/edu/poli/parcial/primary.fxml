@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="co.edu.poli.controlador.PleaseProvideControllerClassName" prefWidth="800" prefHeight="600">
+    <!-- Campos -->
+    <TextField fx:id="txf1" layoutX="20" layoutY="20" promptText="Numero de placa" prefWidth="300"/>
+    <TextField fx:id="txf2" layoutX="340" layoutY="20" promptText="Nombre del conductor..." prefWidth="300"/>
+    <TextField fx:id="txf3" layoutX="20" layoutY="60" promptText="Color del automovil" prefWidth="300"/>
+
+    <!-- Radio buttons -->
+    <Label layoutX="540" layoutY="40" text="Tipo de automovil"/>
+    <RadioButton fx:id="bus" layoutX="540" layoutY="70" text="Bus"/>
+    <RadioButton fx:id="camion" layoutX="600" layoutY="70" text="Camion"/>
+
+    <!-- Buttons -->
+    <Button fx:id="btt1" layoutX="20" layoutY="110" text="Agregar" onAction="#click"/>
+    <Button fx:id="btt2" layoutX="120" layoutY="110" text="Buscar" onAction="#click"/>
+    <Button fx:id="btt3" layoutX="220" layoutY="110" text="Eliminar" onAction="#click"/>
+    <Button fx:id="btt4" layoutX="320" layoutY="110" text="Editar" onAction="#click"/>
+
+    <!-- Table -->
+    <TableView fx:id="tabla" layoutX="10" layoutY="160" prefWidth="770" prefHeight="420">
+        <columns>
+            <TableColumn fx:id="colPlaca" text="Placa" prefWidth="180"/>
+            <TableColumn fx:id="colTipo" text="Tipo de automovil" prefWidth="180"/>
+            <TableColumn fx:id="colConductor" text="Conductor" prefWidth="200"/>
+            <TableColumn fx:id="colColor" text="Color" prefWidth="200"/>
+        </columns>
+    </TableView>
+</AnchorPane>
